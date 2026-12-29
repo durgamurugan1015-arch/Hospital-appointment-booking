@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Appointment Booking</title>
+</head>
+<body>
+
+<h1>HOSPITAL APPOINTMENT BOOKING</h1>
+<p>Welcome to our Health care  Online Hospital Booking System</p>
+
+<hr>
+
+<h2>1. Patient Registration</h2>
+
+<form>
+    Patient Name:
+    <input type="text" placeholder="Enter Name"><br><br>
+
+    Age:
+    <input type="number" placeholder="Enter Age"><br><br>
+
+    Gender:
+    <select>
+        <option>Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select><br><br>
+
+    Phone Number:
+    <input type="tel" placeholder="Enter Phone Number"><br><br>
+
+    Email:
+    <input type="email" placeholder="Enter Email"><br><br>
+
+    Address:
+    <textarea placeholder="Enter Address"></textarea><br><br>
+
+    <button type="submit">Register</button>
+</form>
+
+<hr>
+
+<h2>2. View Doctors</h2>
+
+<table border="1">
+    <tr>
+        <th>Doctor ID</th>
+        <th>Doctor Name</th>
+        <th>Specialization</th>
+    </tr>
+
+    <tr>
+        <td>116</td>
+        <td>Dr. Janaki</td>
+        <td>General physician</td>
+    </tr>
+
+    <tr>
+        <td>117</td>
+        <td>Dr. Sandhiya</td>
+        <td>Cardiologist</td>
+    </tr>
+
+    <tr>
+        <td>118</td>
+        <td>Dr. Heena Amrin</td>
+        <td>Neurologist</td>
+    </tr>
+</table>
+
+<hr>
+
+<h2>3. Book Appointment</h2>
+
+<form>
+    Patient ID:
+    <input type="number"><br><br>
+
+    Select Doctor:
+    <select>
+        <option>Dr. Ravi</option>
+        <option>Dr. Priya</option>
+        <option>Dr. Kumar</option>
+    </select><br><br>
+
+    Appointment Date:
+    <input type="date"><br><br>
+
+    Appointment Time:
+    <input type="time"><br><br>
+
+    Reason for Visit:
+    <textarea placeholder="Enter Reason"></textarea><br><br>
+
+    <button type="submit">Book Appointment</button>
+</form>
+
+<hr>
+
+<h2>4. Track Appointment Status</h2>
+
+<form>
+    Appointment ID:
+    <input type="number" placeholder="Enter Appointment ID"><br><br>
+
+    <button type="submit">Check Status</button>
+</form>
+
+<p>Appointment Status:</p>
+<ul>
+    <li>Pending</li>
+    <li>Approved</li>
+    <li>Rejected</li>
+    <li>Completed</li>
+</ul>
+
+<hr>
+
+<h2>Contact Information</h2>
+<p>Hospital Name: Health Care Hospital</p>
+<p>Phone: 7880947300</p>
+<p>Email: health care@gmail.com</p>
+<p>Address: Chennai, Tamil Nadu</p>
+
+</body>
+</html>
